@@ -1,8 +1,8 @@
-<h1 align="center">Dream-as-a-Service</h1>
+<h1 align="center">Lethe · 忘川</h1>
 
 <p align="center">
   <strong>A long-term memory lifecycle service for AI agents.</strong><br>
-  Agents collect raw observations by day. An explicit dream phase consolidates them into durable memory by night.
+  Agents collect raw observations by day. An explicit dream phase decides what to consolidate — and what to let go — by night.
 </p>
 
 <p align="center">
@@ -17,14 +17,14 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/frontend-hero.png" alt="Dream-as-a-Service — neural constellation memory observatory" width="920" />
+  <img src="docs/images/frontend-hero.png" alt="Lethe — neural constellation memory observatory" width="920" />
 </p>
 
 ## What it is
 
 Most agent memory systems fail the same way: they store everything indiscriminately and recall stale fragments as if they were still true.
 
-Dream-as-a-Service is a self-hosted full-stack reference implementation that treats agent memory as a **governed lifecycle**, not a chat archive or a passive vector bucket:
+Named after the river of forgetfulness, **Lethe** is a self-hosted full-stack reference implementation that treats agent memory as a **governed lifecycle** — where forgetting and pruning matter just as much as storing:
 
 | | What it does | Why it matters |
 |---|---|---|
@@ -56,8 +56,8 @@ On first startup, the backend seeds a realistic demo dataset (user preferences, 
 ### One-command Docker Compose
 
 ```bash
-git clone https://github.com/GavinWu326/dream-as-a-service.git
-cd dream-as-a-service
+git clone https://github.com/GavinWu326/lethe.git
+cd lethe
 docker compose up --build
 ```
 
@@ -115,7 +115,7 @@ Covers seed-data initialization, scoped context retrieval, manual dream consolid
 
 ## Where it stands
 
-Dream-as-a-Service is a **pre-1.0 reference implementation**. It runs end to end with deterministic rule-based consolidation, SQLite storage, automated tests, and Docker Compose packaging.
+Lethe is a **pre-1.0 reference implementation**. It runs end to end with deterministic rule-based consolidation, SQLite storage, automated tests, and Docker Compose packaging.
 
 What is intentionally not built yet:
 
@@ -149,5 +149,5 @@ Tech stack: Python, FastAPI, SQLAlchemy, SQLite, Pytest, React, TypeScript, Vite
 ---
 
 <p align="center">
-  <sub>A good memory system does not just ask what it can store — it asks what deserves to survive the night.</sub>
+  <sub>Lethe — a good memory system does not just ask what it can store; it asks what deserves to survive the night.</sub>
 </p>
