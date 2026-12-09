@@ -1,8 +1,8 @@
-<h1 align="center">Dream-as-a-Service</h1>
+<h1 align="center">Lethe · 忘川</h1>
 
 <p align="center">
   <strong>面向 AI 智能体的长期记忆生命周期服务。</strong><br>
-  白天，智能体自由采集原始观察信号；夜晚，显式的 Dream 整理阶段将其沉淀为可召回的持久记忆。
+  白天，智能体自由采集原始观察信号；夜晚，显式的 Dream 整理阶段决定哪些值得沉淀、哪些应当归档遗忘。
 </p>
 
 <p align="center">
@@ -17,14 +17,14 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/frontend-hero.png" alt="Dream-as-a-Service — 神经元星图记忆观测站" width="920" />
+  <img src="docs/images/frontend-hero.png" alt="Lethe — 神经元星图记忆观测站" width="920" />
 </p>
 
 ## 它是什么
 
 大多数智能体记忆系统最终都死于同一种问题：记得太多、没有边界，把早已过期的碎片当成事实反复召回。
 
-Dream-as-a-Service 是一个可自托管的全栈参考实现，把智能体记忆建模成一套**有治理机制的生命周期系统**，而不是聊天归档库或被动向量桶：
+**Lethe（忘川）** 是一个可自托管的全栈参考实现，把智能体记忆建模成一套**有治理机制的生命周期系统**——在这里，“修剪与遗忘”和“写入与留存”同等重要：
 
 | | 能力 | 设计出发点 |
 |---|---|---|
@@ -56,8 +56,8 @@ Dream-as-a-Service 是一个可自托管的全栈参考实现，把智能体记�
 ### Docker Compose 一键启动
 
 ```bash
-git clone https://github.com/GavinWu326/dream-as-a-service.git
-cd dream-as-a-service
+git clone https://github.com/GavinWu326/lethe.git
+cd lethe
 docker compose up --build
 ```
 
@@ -115,7 +115,7 @@ pytest
 
 ## 当前状态与边界
 
-本项目处于 **pre-1.0 参考实现阶段**，已跑通端到端确定性整理引擎、SQLite 持久化、API 测试和 Docker Compose 交付。
+Lethe 处于 **pre-1.0 参考实现阶段**，已跑通端到端确定性整理引擎、SQLite 持久化、API 测试和 Docker Compose 交付。
 
 以下能力尚未内置：
 
@@ -149,5 +149,5 @@ docker-compose.yml         # 全栈本地编排（后端 + Nginx 前端）
 ---
 
 <p align="center">
-  <sub>一个好的记忆系统不只问“能存下什么”，更要问“什么值得穿过黑夜被真正留下”。</sub>
+  <sub>Lethe · 忘川 — 一个好的记忆系统不只问“能存下什么”，更要问“什么值得穿过黑夜被真正留下”。</sub>
 </p>
